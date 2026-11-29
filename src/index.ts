@@ -15,7 +15,7 @@ app.use(logger());
 app.use(
   "*",
   cors({
-    origin: ["http://localhost:5173", "https://benihbibit.netlify.app/"],
+    origin: ["http://localhost:5173", "https://benihbibit.netlify.app"],
     allowMethods: ["GET", "POST", "PUT", "DELETE", "OPTIONS", "PATCH"],
     exposeHeaders: ["x-total", "x-page", "x-page-size", "x-total-pages"],
   }),
